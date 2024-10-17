@@ -11,11 +11,11 @@ This modpack adds in several cool mods! From mods as small as a search bar for y
 _This modpack adds..._
 **Better Weather! Guns! Optimizations! Create mods & addons!**
 
-The server has more features such as:
-- Create: Let the Adventure Begin!
-- Terralith
-- Nullscape
-- Amplified Nether generation
+_The server has more features such as:_
+- **Create: Let the Adventure Begin!**
+- **Terralith**
+- **Nullscape**
+- **Amplified Nether generation**
 
 
 **(Scroll down to see the FULL modlist)**

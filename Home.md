@@ -1,8 +1,8 @@
 FORGE VERSION: 47.3.0
 MINECRAFT VERSION: 1.20.1
 
-**➡️SERVER IP:** ways-mf.joinmc.link
-**➡️DISCORD😎:** https://discord.gg/xcXHGHX9Hd
+- **➡️SERVER IP:** ways-mf.joinmc.link
+- **➡️DISCORD😎:** https://discord.gg/xcXHGHX9Hd
 
 This modpack adds in several cool mods! From mods as small as a search bar for your keybinds section. To entire Guns added to the game! This modpack has it all!
 

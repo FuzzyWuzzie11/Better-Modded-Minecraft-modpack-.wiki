@@ -1,5 +1,5 @@
-FORGE VERSION: 47.3.0
-MINECRAFT VERSION: 1.20.1
+- FORGE VERSION: 47.3.0
+- MINECRAFT VERSION: 1.20.1
 
 - **➡️SERVER IP:** ways-mf.joinmc.link
 - **➡️DISCORD😎:** https://discord.gg/xcXHGHX9Hd
